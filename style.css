@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background: #fff0f5;
+    text-align: center;
+    color: #a04355;
+  }
+  
+  .botao-inicio {
+    margin-top: 40vh;
+    padding: 20px 50px;
+    font-size: 26px;
+    cursor: pointer;
+    background: linear-gradient(145deg, #fddde6, #f9c9d1);
+    border: none;
+    border-radius: 50px;
+    color: #a04355;
+    font-weight: bold;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s ease-in-out;
+    animation: pulse 2s infinite;
+  }
+  
+  .botao-inicio:hover {
+    background: linear-gradient(145deg, #fbcbd8, #f7b7c3);
+    transform: scale(1.05);
+  }
+  
+  @keyframes pulse {
+    0% { transform: scale(1); box-shadow: 0 0 10px rgba(255,182,193, 0.4); }
+    50% { transform: scale(1.03); box-shadow: 0 0 20px rgba(255,182,193, 0.6); }
+    100% { transform: scale(1); box-shadow: 0 0 10px rgba(255,182,193, 0.4); }
+  }
+  
+  .spotify {
+    margin-top: 30px;
+  }
+  
+  .slider {
+    margin: 30px auto;
+    max-width: 400px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 15px;
+    position: relative;
+  }
+  
+  .slide {
+    width: 100%;
+    height: 100%;
+    display: none;
+    object-fit: cover;
+    border-radius: 15px;
+  }
+  
+  .slide.ativo {
+    display: block;
+  }
+  
+  .mensagem {
+    font-size: 24px;
+    margin: 20px 0;
+    color: #a04355;
+  }
+  
+  .contador {
+    font-size: 20px;
+    font-weight: bold;
+    color: #a04355;
+  }
